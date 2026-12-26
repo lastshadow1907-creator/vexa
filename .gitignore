@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.DS_Store
+.vercel/
+public/sounds/*.wav
+android/app/src/main/res/raw/vexa_ring141.wav
+android/.gradle/
+android/local.properties
+android/**/build/
